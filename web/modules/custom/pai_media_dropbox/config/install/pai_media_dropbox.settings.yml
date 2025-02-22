@@ -1,0 +1,2 @@
+directory_path: 'public://media_dropbox'
+allowed_extensions: 'jpg,png,gif,mp4,mov'

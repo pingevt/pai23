@@ -1,0 +1,6 @@
+pai_media_dropbox.settings:
+  title: 'PAI Media Dropbox'
+  description: 'Configure the PAI Media Dropbox settings.'
+  route_name: pai_media_dropbox.settings
+  parent: system.admin_config_media
+  weight: 100

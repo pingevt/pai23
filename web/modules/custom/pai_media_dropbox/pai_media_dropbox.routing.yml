@@ -1,0 +1,7 @@
+pai_media_dropbox.settings:
+  path: '/admin/config/media/pai-media-dropbox'
+  defaults:
+    _form: '\Drupal\pai_media_dropbox\Form\MediaDropboxSettingsForm'
+    _title: 'PAI Media Dropbox Settings'
+  requirements:
+    _permission: 'administer site configuration'

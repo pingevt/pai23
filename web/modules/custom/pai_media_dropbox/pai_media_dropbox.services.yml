@@ -1,0 +1,4 @@
+services:
+  pai_media_dropbox.service:
+    class: 'Drupal\pai_media_dropbox\Service\MediaDropboxService'
+    arguments: ['@config.factory']
