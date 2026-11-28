@@ -1,0 +1,6 @@
+name: 'PAI Media Dropbox'
+type: module
+description: 'Recursively scans a configured directory for media files and can be triggered via Drush.'
+package: Custom
+core_version_requirement: ^10 || ^11
+dependencies: {}
